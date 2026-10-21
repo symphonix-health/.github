@@ -5,7 +5,7 @@
   <br />
   Move clinical and AI data safely, reliably, and at national scale.
   <br /><br />
-  <a href="https://github.com/symphonix-health/symphonix-health.github.io/blob/main/docs/system-catalogue.md"><img alt="System catalogue" src="https://img.shields.io/badge/catalogue-64_repos-14919B?style=flat-square" /></a>
+  <a href="https://github.com/symphonix-health/symphonix-health.github.io/blob/main/docs/system-catalogue.md"><img alt="System catalogue" src="https://img.shields.io/badge/catalogue-68_repos-14919B?style=flat-square" /></a>
   <img alt="Evidence rule" src="https://img.shields.io/badge/evidence-repo_local_proof_required-14B8A6?style=flat-square" />
 </div>
 
@@ -29,7 +29,7 @@ The repositories in this organisation represent the HelixCare stack end-to-end:
 - Documentation, implementation, and operations support (public docs, implementation assets, tooling, and organisational infrastructure)
 For the current repository inventory, refer to the live system catalogue and organisation repository list.
 
-The catalogue was verified from `Symphonix-Health` on 2026-08-24. It is an orientation index, not a readiness verdict. Use repo-local tests, CAID artefacts, seeded data, and runbooks for delivery, safety, or compliance claims.
+The catalogue was verified from `Symphonix-Health` on 2026-10-21. It is an orientation index, not a readiness verdict. Use repo-local tests, CAID artefacts, seeded data, and runbooks for delivery, safety, or compliance claims.
 
 `FHIR R4` | `HL7 v2` | `CDA` | `X12` | `DICOM` | `SNOMED CT` | `ICD-10/11` | `OpenHIE` | `GHARRA` | `Nexus A2A`
 
@@ -56,6 +56,7 @@ The catalogue was verified from `Symphonix-Health` on 2026-08-24. It is an orien
 | [clinical-pathways](https://github.com/symphonix-health/clinical-pathways) | NICE and WHO pathway personalisation and execution over Bridge SDK routes. |
 | [clinical-trial-system](https://github.com/symphonix-health/clinical-trial-system) | Clinical trial management for protocol lifecycle, sites, subjects, IP accountability, and adverse events. |
 | [community-nursing](https://github.com/symphonix-health/community-nursing) | District nursing visit coordination, wound care, and palliative workflows. |
+| [enterprise-epr](https://github.com/symphonix-health/enterprise-epr) | Enterprise electronic patient record: openEHR-style clinical data repository, master patient identity, PAS/ADT, order communications, statutory reporting, AQL, and consent-scoped FHIR R4 views. |
 | [epaccs](https://github.com/symphonix-health/epaccs) | Electronic palliative care coordination with ReSPECT, ADRT, DNACPR, and proxy consent. |
 | [eps](https://github.com/symphonix-health/eps) | Electronic Prescription Service clinical workflow simulator. |
 | [erp](https://github.com/symphonix-health/erp) | Healthcare enterprise ERP for GL, AP, AR, procurement, inventory, HR, and payroll. |
@@ -109,10 +110,13 @@ The catalogue was verified from `Symphonix-Health` on 2026-08-24. It is an orien
 | Repository | Role |
 |---|---|
 | [.github](https://github.com/symphonix-health/.github) | Organisation profile README, the GitHub system atlas, and public GitHub landing content. |
+| [alerting](https://github.com/symphonix-health/alerting) | Shared Prometheus and Alertmanager base rules for the estate's observability plan. |
+| [dashboards](https://github.com/symphonix-health/dashboards) | Parameterised Grafana service dashboard template shared across the estate. |
 | [design-system](https://github.com/symphonix-health/design-system) | Design tokens, brand assets, UI kits, and the Symphonix launchpad prototype. |
 | [kenya-uhc-implementation](https://github.com/symphonix-health/kenya-uhc-implementation) | Kenya SHA/SHIF UHC implementation planning and pilot evidence. |
 | [symphonix-demo-tunnel](https://github.com/symphonix-health/symphonix-demo-tunnel) | Governed, short-lived Cloudflare demo tunnel control plane for the estate. |
 | [symphonix-email-action-worker](https://github.com/symphonix-health/symphonix-email-action-worker) | Cloudflare inbound email worker for structured agent actions. |
+| [symphonix-health-docs](https://github.com/symphonix-health/symphonix-health-docs) | Internal documentation, brand assets, research, and strategy for Symphonix Health. |
 | [symphonix-health.github.io](https://github.com/symphonix-health/symphonix-health.github.io) | Documentation site for platform, protocol, architecture, and catalogue content. |
 | [symphonix-public](https://github.com/symphonix-health/symphonix-public) | Public website, blog, launch material, and marketing site assets. |
 | [tool-library](https://github.com/symphonix-health/tool-library) | Non-healthcare civic-domain CAID pipeline stress-test target. |
