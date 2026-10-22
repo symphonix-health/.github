@@ -5,12 +5,12 @@
   <br />
   Move clinical and AI data safely, reliably, and at national scale.
   <br /><br />
-  <a href="https://github.com/symphonix-health/symphonix-health.github.io/blob/main/docs/system-catalogue.md"><img alt="System catalogue" src="https://img.shields.io/badge/catalogue-68_repos-14919B?style=flat-square" /></a>
+  <a href="https://symphonix-health.com/pages/ecosystem"><img alt="System catalogue" src="https://img.shields.io/badge/catalogue-68_repos-14919B?style=flat-square" /></a>
   <img alt="Evidence rule" src="https://img.shields.io/badge/evidence-repo_local_proof_required-14B8A6?style=flat-square" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/symphonix-health/symphonix-health.github.io/blob/main/docs/system-catalogue.md">
+  <a href="https://symphonix-health.com/pages/ecosystem">
     <img src="https://raw.githubusercontent.com/symphonix-health/.github/master/profile/assets/github-org-atlas.svg" alt="Symphonix Health GitHub system atlas" width="100%" />
   </a>
 </p>
@@ -124,7 +124,7 @@ The catalogue was verified from `Symphonix-Health` on 2026-10-21. It is an orien
 
 ## Documentation
 
-- [System catalogue](https://symphonix-health.github.io/docs/system-catalogue)
-- [Nexus A2A protocol](https://github.com/symphonix-health/nexus-a2a-protocol)
-- [GHARRA global agent registry](https://github.com/symphonix-health/global-agent-registry)
-- [Documentation site](https://symphonix-health.github.io)
+- [System catalogue](https://symphonix-health.com/pages/ecosystem)
+- [Nexus A2A protocol](https://symphonix-health.com/pages/agent-protocol)
+- [GHARRA global agent registry](https://symphonix-health.com/pages/agent-registry)
+- [Developer documentation](https://symphonix-health.com/pages/developers)
