@@ -37,8 +37,8 @@ The catalogue was verified from `Symphonix-Health` on 2026-10-21. It is an orien
 
 | Repository | Role |
 |---|---|
-| [BulletTrain](https://github.com/symphonix-health/BulletTrain) | FHIR R4-native health information exchange and orchestration fabric. |
-| [global-agent-registry](https://github.com/symphonix-health/global-agent-registry) | GHARRA registry for healthcare agent discovery, trust, routing, and federation. |
+| BulletTrain | FHIR R4-native health information exchange and orchestration fabric. |
+| global-agent-registry | GHARRA registry for healthcare agent discovery, trust, routing, and federation. |
 | [nexus-a2a-protocol](https://github.com/symphonix-health/nexus-a2a-protocol) | JSON-RPC 2.0 agent-to-agent protocol and command-centre reference implementation. |
 | [symphonix-bridge-sdk](https://github.com/symphonix-health/symphonix-bridge-sdk) | Protocol translation SDK using FHIR R4 as the canonical clinical pivot. |
 | [prompt-engine](https://github.com/symphonix-health/prompt-engine) | YAML-driven prompt assembly, policy clauses, and multi-agent optimisation. |
