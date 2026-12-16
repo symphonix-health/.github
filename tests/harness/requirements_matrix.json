@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "repository": ".github",
+  "source": "docs/requirements/functional-requirements.md",
+  "requirements": [
+    {
+      "requirement_id": "REQ-ORG-001",
+      "title": "Organisation-wide agent chatmodes and governance profiles",
+      "category": "functional",
+      "source": "docs/requirements/functional-requirements.md",
+      "coverage_status": "covered",
+      "statement_source": "authored_from_codebase_and_readme",
+      "statement": "The symphonix-health .github repository SHALL maintain versioned organisation-wide chatmodes and governance defaults consumed across first-party repositories.",
+      "code_anchor": "chatmodes/appdna.chatmode.md",
+      "use_case_ids": [
+        "UC-ORG-001"
+      ],
+      "acceptance_criteria": [
+        {
+          "ac_id": "REQORG001-AC01",
+          "status": "active",
+          "statement": "GIVEN chatmodes/ in symphonix-health/.github, WHEN validated, THEN every chatmode file is valid UTF-8 Markdown with clear behavioural scope."
+        }
+      ]
+    },
+    {
+      "requirement_id": "NFR-ORG-001",
+      "title": "No secrets or machine-specific paths in org defaults",
+      "category": "non_functional",
+      "source": "docs/requirements/functional-requirements.md",
+      "coverage_status": "covered",
+      "statement_source": "authored_from_codebase_and_readme",
+      "statement": "Organisation-wide .github files SHALL contain zero credentials, tokens, or machine-local home paths.",
+      "code_anchor": "chatmodes/appdna.chatmode.md",
+      "use_case_ids": [
+        "UC-ORG-002"
+      ],
+      "acceptance_criteria": [
+        {
+          "ac_id": "NFRORG001-AC01",
+          "status": "active",
+          "statement": "GIVEN all tracked files in .github, WHEN scanned for hardcoded machine paths or secrets, THEN zero violations exist."
+        }
+      ]
+    }
+  ]
+}
